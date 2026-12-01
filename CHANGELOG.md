@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.6.1](https://github.com/ultratendency/kafka-ldap-integration/compare/v3.6.0...v3.6.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* target Java 21 and keep Kafka/slf4j out of shadow JAR ([#1045](https://github.com/ultratendency/kafka-ldap-integration/issues/1045)) ([e758bcb](https://github.com/ultratendency/kafka-ldap-integration/commit/e758bcb1358ff8cc9395fc7a6057ca707dd696c7))
+
 ## [3.6.0](https://github.com/ultratendency/kafka-ldap-integration/compare/v3.5.0...v3.6.0) (2026-11-06)
 
 
