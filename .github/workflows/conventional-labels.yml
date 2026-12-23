@@ -2,7 +2,7 @@
 name: conventional-release-labels
 
 on:
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - edited
@@ -10,6 +10,13 @@ on:
 jobs:
   label:
     name: conventional-release-labels
+
+    # Fork PRs only get a read-only GITHUB_TOKEN, so labels can't be applied.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+
+    permissions:
+      issues: write
+      pull-requests: write
 
     runs-on: ubuntu-24.04
 
